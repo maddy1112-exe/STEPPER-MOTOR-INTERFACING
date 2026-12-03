@@ -70,8 +70,8 @@ L1:      DEC DX
 DATA:    DB 09H, 05H, 06H, 0AH ; Array of data
 ```
 ## OUTPUT OF THE PROGRAM:
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/0f2868d6-fca5-4100-8ce6-f7e12fa40ae3" />
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/bbab4f97-6da8-4271-9dd4-017a77508a17" />
+<img width="1200" height="1055" alt="image" src="https://github.com/user-attachments/assets/402d4a96-76b6-4ae2-bcd7-c0e7afbb121a" />
+
 
 ## RESULT
 
